@@ -1,0 +1,47 @@
+# ── Training output (hasil training besar, tidak perlu di-push) ──────────────
+runs/
+
+# ── Model weights (bisa sangat besar, download ulang saat training) ───────────
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual Environment ───────────────────────────────────────────────────────
+venv/
+env/
+.env
+.venv/
+
+# ── Screenshot hasil deteksi ──────────────────────────────────────────────────
+screenshot_*.jpg
+output.jpg
+
+# ── Jupyter Notebook ──────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── EasyOCR model cache ───────────────────────────────────────────────────────
+.EasyOCR/
