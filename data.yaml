@@ -1,0 +1,12 @@
+train: train/images
+val: valid/images
+test: test/images
+
+names: 
+  0: rp1000
+  1: rp10000
+  2: rp100000
+  3: rp2000
+  4: rp20000
+  5: rp5000
+  6: rp50000
